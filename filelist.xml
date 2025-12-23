@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="NT Neurology" modversion="1.0.0" corepackage="False" >
+  <Other file="%ModDir%/metadata.xml" />
+</contentpackage>
